@@ -103,6 +103,7 @@
   "https://rt-audit-hack-777.devpost.com/": "244 5th Ave, New York, NY 10001, USA",
   "https://sand-hacks-26.devpost.com/": "9736 Engineers Ln, La Jolla, CA 92093, USA",
   "https://sandbox-test-2.devpost.com/": "10504 Princess Elizabeth Ave NW, Edmonton, AB T5G 3K4, Canada",
+  "https://sapiens-hackathon.devpost.com/": "501 Folsom St, San Francisco, CA 94105, USA",
   "https://sc-quantathon-v4.devpost.com/": "405 S Palmetto Blvd, Clemson, SC 29634, USA",
   "https://spartahack-12.devpost.com/": "642 Red Cedar Rd, East Lansing, MI 48824, USA",
   "https://start-hack-league-munich-2026.devpost.com/": "Audimax, Maxvorstadt, 80333 München, Germany",
@@ -341,6 +342,10 @@
   "501 e tyler mall, tempe, az 85281, usa": [
    33.42004,
    -111.9321
+  ],
+  "501 folsom st, san francisco, ca 94105, usa": [
+   37.78698,
+   -122.39447
   ],
   "51 college ave, troy, ny 12180, usa": [
    42.72912,
