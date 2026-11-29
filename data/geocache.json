@@ -6,6 +6,7 @@
   "https://ai-usc.devpost.com/": "1031 Downey Way, Los Angeles, CA 90089, USA",
   "https://aichr-space.devpost.com/": "5555 Greenwich Rd, Virginia Beach, VA 23462, USA",
   "https://algoconnect-quantathon-2026.devpost.com/": "285 Pl. d'Youville, Montréal, QC H2Y 2A4, Canada",
+  "https://bc-hacks-26.devpost.com/": "3187 University Way, Kelowna, BC V1V 1V7, Canada",
   "https://bearhacks2027.devpost.com/": "4180 Duke of York Blvd, Mississauga, ON L5B 0G5, Canada",
   "https://bharat-builds-tour.devpost.com/": "Jaipur, Rajasthan, India",
   "https://bisonhacks-2027.devpost.com/": "School of Business, 2600 6th St NW, Washington, DC 20059, USA",
@@ -264,6 +265,10 @@
   "285 pl. d'youville, montréal, qc h2y 2a4, canada": [
    45.50175,
    -73.55537
+  ],
+  "3187 university way, kelowna, bc v1v 1v7, canada": [
+   49.94003,
+   -119.39794
   ],
   "32 leavygreave rd, broomhall, sheffield s3 7rd, uk": [
    53.38162,
