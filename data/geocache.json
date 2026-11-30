@@ -15,6 +15,7 @@
   "https://bostonhacks-2026.devpost.com/": "George Sherman Union, 775 Commonwealth Ave, Boston, MA 02215, USA",
   "https://build-ai-on-kaspa.devpost.com/": "Bâtiment Voltaire, 14, 16 Rue Voltaire, 94270 Le Kremlin-Bicêtre, France",
   "https://build-day.devpost.com/": "Durham, UK",
+  "https://build305.devpost.com/": "11200 SW 8th St, Miami, FL 33199, USA",
   "https://buildsgiving.devpost.com/": "10800 Torre Ave, Cupertino, CA 95014, USA",
   "https://business-battkefuekd.devpost.com/": "4802 Lakeview Ave, Yorba Linda, CA 92886, USA",
   "https://central-hacks.devpost.com/": "Pearce Hall, Mt Pleasant, MI 48858, USA",
@@ -162,6 +163,10 @@
   "11098 fgcu blvd n, fort myers, fl 33965, usa": [
    26.46519,
    -81.77018
+  ],
+  "11200 sw 8th st, miami, fl 33199, usa": [
+   25.75539,
+   -80.37628
   ],
   "113 w 60th st, new york, ny 10023, usa": [
    40.77077,
