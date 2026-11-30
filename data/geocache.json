@@ -20,6 +20,7 @@
   "https://business-battkefuekd.devpost.com/": "4802 Lakeview Ave, Yorba Linda, CA 92886, USA",
   "https://central-hacks.devpost.com/": "Pearce Hall, Mt Pleasant, MI 48858, USA",
   "https://checkpoint-journeys-hanoi.devpost.com/": "Khu đô thị Mỗ Lao, Hà Đông, Hà Nội, Vietnam",
+  "https://circuitbreak-2026.devpost.com/": "Outer Ring Rd, Bengaluru, Karnataka, India",
   "https://civic-hacks-2027-32027.devpost.com/": "Center for Computing & Data Sciences Boston University, 665 Commonwealth Ave, Boston, MA 02215, USA",
   "https://creator-economy-you-hack.devpost.com/": "25 Kent Ave, Brooklyn, NY 11249, USA",
   "https://cues-edge-impulse-hackathon.devpost.com/": "Cambridge, UK",
@@ -128,6 +129,7 @@
   "https://visionhacks.devpost.com/": "1430 Trafalgar Rd, Oakville, ON L6H 2L1, Canada",
   "https://wellesleyhack-2026.devpost.com/": "Lulu Chow Wang Campus Center, 21 Wellesley College Rd, Wellesley, MA 02481, USA",
   "https://what-the-hack-2026.devpost.com/": "8 Somapah Rd, Singapore 487372",
+  "https://whrac.devpost.com/": "Parking lot, 330 Yale Ave N, Seattle, WA 98109, USA",
   "https://whs-build.devpost.com/": "14201 Briar Forest Dr, Houston, TX 77077, USA",
   "https://wics-geaux-hack-2027.devpost.com/": "3304 S Quad Dr, Baton Rouge, LA 70803, USA",
   "https://wohack.devpost.com/": "Bancroft Building, Bethnal Green, London E1 4NP, UK",
@@ -278,6 +280,10 @@
   "32 leavygreave rd, broomhall, sheffield s3 7rd, uk": [
    53.38162,
    -1.48214
+  ],
+  "330 yale ave n, seattle, wa 98109, usa": [
+   47.62172,
+   -122.32982
   ],
   "3304 s quad dr, baton rouge, la 70803, usa": [
    30.40661,
@@ -671,10 +677,15 @@
    45.42088,
    -75.69011
   ],
+  "outer ring rd, bengaluru, karnataka, india": [
+   13.03061,
+   77.54044
+  ],
   "paris, france": [
    48.85889,
    2.32004
   ],
+  "parking lot, 330 yale ave n, seattle, wa 98109, usa": null,
   "pavillons pierre-lassonde et claudette mckay-lassonde, 2500 chem. de polytechnique, montreal, qc h3t 1j4, canada": null,
   "pearce hall, mt pleasant, mi 48858, usa": [
    43.58657,
