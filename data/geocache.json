@@ -23,6 +23,7 @@
   "https://checkpoint-journeys-hanoi.devpost.com/": "Khu đô thị Mỗ Lao, Hà Đông, Hà Nội, Vietnam",
   "https://circuitbreak-2026.devpost.com/": "Outer Ring Rd, Bengaluru, Karnataka, India",
   "https://civic-hacks-2027-32027.devpost.com/": "Center for Computing & Data Sciences Boston University, 665 Commonwealth Ave, Boston, MA 02215, USA",
+  "https://columbia-devfest-2027.devpost.com/": "Broadway & W 116th St, New York, NY 10027, USA",
   "https://creator-economy-you-hack.devpost.com/": "25 Kent Ave, Brooklyn, NY 11249, USA",
   "https://cues-edge-impulse-hackathon.devpost.com/": "Cambridge, UK",
   "https://cursorflowaitr.devpost.com/": "Malwa County, Mangliya, Rahu Khedi, Indore, Madhya Pradesh 453771, India",
@@ -507,6 +508,10 @@
    48.73369,
    21.24095
   ],
+  "broadway & w 116th st, new york, ny 10027, usa": [
+   40.80778,
+   -73.96385
+  ],
   "brooklyn, new york, us": [
    40.6526,
    -73.94972
@@ -657,6 +662,10 @@
    -79.67651
   ],
   "montreal, qc h3t 1j4, canada": [
+   45.50318,
+   -73.56981
+  ],
+  "montreal, qc, ca": [
    45.50318,
    -73.56981
   ],
@@ -828,6 +837,10 @@
   ],
   "washburn building, 100 institute rd, worcester, ma 01609, usa": null,
   "waterloo, on n2k 0g3, canada": [
+   43.46527,
+   -80.5223
+  ],
+  "waterloo, ontario, ca": [
    43.46527,
    -80.5223
   ],
