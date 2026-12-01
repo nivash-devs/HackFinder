@@ -81,6 +81,7 @@
   "https://kaya-ai-grand-challenge.devpost.com/": "Mumbai, Maharashtra, India",
   "https://khe-2027.devpost.com/": "400 Janik Dr, Kent, OH 44240, USA",
   "https://kickstart-2026.devpost.com/": "2053 Main Mall, Vancouver, BC V6T 1Z2, Canada",
+  "https://lancerhacks-x-32290.devpost.com/": "1885 Miramonte Ave, Mountain View, CA 94040, USA",
   "https://llhhackdayindore.devpost.com/": "Bypass Road, Square, Malwa County, Mangliya, Indore, Madhya Pradesh 453771, India",
   "https://loohacks.devpost.com/": "2240 University Ave E, Waterloo, ON N2K 0G3, Canada",
   "https://loop.devpost.com/": "Student Union Bldg, 6138 Student Union Blvd #2201, Vancouver, BC V6T 1Z1, Canada",
@@ -218,6 +219,10 @@
   "16 rue voltaire, 94270 le kremlin-bicêtre, france": [
    48.81579,
    2.36352
+  ],
+  "1885 miramonte ave, mountain view, ca 94040, usa": [
+   37.37335,
+   -122.08692
   ],
   "1900 university ave, austin, tx 78705, usa": [
    30.28203,
