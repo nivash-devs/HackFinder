@@ -582,6 +582,10 @@
    38.83457,
    -77.23587
   ],
+  "gainesville, florida, us": [
+   29.65197,
+   -82.32498
+  ],
   "george sherman union, 775 commonwealth ave, boston, ma 02215, usa": [
    42.35097,
    -71.10898
@@ -604,6 +608,10 @@
    22.72036,
    75.8682
   ],
+  "isla vista, ca, us": [
+   34.41456,
+   -119.85687
+  ],
   "jaipur, rajasthan, india": [
    26.91546,
    75.81898
@@ -620,6 +628,14 @@
   "la jolla, ca 92093, usa": [
    32.84016,
    -117.27408
+  ],
+  "la jolla, california, us": [
+   32.84585,
+   -117.25757
+  ],
+  "leeds, west yorkshire, gb": [
+   53.79742,
+   -1.54379
   ],
   "lleida, lleida, spain, es": null,
   "lleida, spain, es": null,
