@@ -38,8 +38,10 @@
   "https://devhacks-2027.devpost.com/": "75A Chancellors Cir, Winnipeg, MB R3T 2N2, Canada",
   "https://devhacks2026.devpost.com/": "Fontana Laboratories, 140 W 19th Ave bldg 151, Columbus, OH 43210, USA",
   "https://devnetwork-api-hackathon-2027.devpost.com/": "5001 Great America Pkwy, Santa Clara, CA 95054, USA",
+  "https://dragonhacks-2027.devpost.com/": "3140 Market St, Philadelphia, PA 19103, USA",
   "https://dtit-hackathon-2026.devpost.com/": "042 00, Boženy Němcovej 7, 042 00 Košice-Sever, Slovakia",
   "https://eaglehacks2027.devpost.com/": "11098 Fgcu Blvd N, Fort Myers, FL 33965, USA",
+  "https://econet-e-novate-hackathon-2026.devpost.com/": "1 Pennefather Ave, Harare, Zimbabwe",
   "https://ese1110f26.devpost.com/": "200 S 33rd St, Philadelphia, PA 19104, USA",
   "https://ese4500f26.devpost.com/": "3317 Chestnut St Bridge, Philadelphia, PA, USA",
   "https://eurekahacks-jr.devpost.com/": "1430 Trafalgar Rd, Oakville, ON L6H 2L1, Canada",
@@ -118,6 +120,7 @@
   "https://svchackathon2027.devpost.com/": "2405 E College Way, Mount Vernon, WA 98273, USA",
   "https://tbd-hackathon.devpost.com/": "3401 Grays Ferry Ave, Philadelphia, PA 19146, USA",
   "https://techtotreasure.devpost.com/": "880 Tully Rd, San Jose, CA 95111, USA",
+  "https://testsubmissionhackathon.devpost.com/": "Parking lot, 330 Yale Ave N, Seattle, WA 98109, USA",
   "https://tfc26.devpost.com/": "45 Arctic Ave, St. John's, NL A1C 5S7, Canada",
   "https://the-upside-hack-2-0.devpost.com/": "5 Ave Taha Hussein, Tunis 1008, Tunisia",
   "https://theagent-to-agent-hackathon.devpost.com/": "OJone Building, 72, Service Rd, LRDE Layout, Doddanekundi, Marathahalli, Bengaluru, Karnataka 560037, India",
@@ -127,6 +130,7 @@
   "https://tum-xr-hackathon-2026.devpost.com/": null,
   "https://ubc-hackathon-2026.devpost.com/": "AT&T Executive Education & Conference Center, 1900 University Ave, Austin, TX 78705, USA",
   "https://uw-msds-2026.devpost.com/": "45th Street Plaza, 1100 NE 45th St, Seattle, WA 98105, USA",
+  "https://vandyhacks-xiii.devpost.com/": "400 24th Ave S, Nashville, TN 37240, USA",
   "https://vibeathon-mexico-2026.devpost.com/": "Blvd. Pdte. Manuel Ávila Camacho 261, Periodista, Miguel Hidalgo, 11220 Ciudad de México, CDMX, Mexico",
   "https://vibecode-animated-maps.devpost.com/": "2484 Plainfield Ave, South Plainfield, NJ 07080, USA",
   "https://visionhacks.devpost.com/": "1430 Trafalgar Rd, Oakville, ON L6H 2L1, Canada",
@@ -141,6 +145,10 @@
  "geo": {
   "042 00, boženy němcovej 7, 042 00 košice-sever, slovakia": null,
   "1 chome-14 taishido, setagaya city, tokyo 154-0004, japan": null,
+  "1 pennefather ave, harare, zimbabwe": [
+   -17.83081,
+   31.03933
+  ],
   "1 university drive, pembroke, nc 28372, usa": [
    34.69167,
    -79.20139
@@ -280,6 +288,10 @@
    45.50175,
    -73.55537
   ],
+  "3140 market st, philadelphia, pa 19103, usa": [
+   39.95478,
+   -75.18645
+  ],
   "3187 university way, kelowna, bc v1v 1v7, canada": [
    49.94003,
    -119.39794
@@ -308,6 +320,10 @@
   "3700 o st nw, washington, dc 20057, usa": [
    38.90894,
    -77.07458
+  ],
+  "400 24th ave s, nashville, tn 37240, usa": [
+   36.14499,
+   -86.80422
   ],
   "400 e orange st., tempe, az 85281, usa": [
    33.41845,
