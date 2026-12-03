@@ -97,6 +97,7 @@
   "https://mcgill-codejam-16.devpost.com/": "Trottier Bldg, 3630 Rue University, Montreal, QC H3A 0C6, Canada",
   "https://money-talks-3.devpost.com/": "140 W 62nd St, New York, NY 10023, USA",
   "https://mosque-expo-hackathon-2026.devpost.com/": "Bath Rd, West Drayton UB7 0EQ, UK",
+  "https://northstar.devpost.com/": "328 W Hastings St, Vancouver, BC V6B 0P7, Canada",
   "https://nsh-rpi-2027.devpost.com/": "51 College Ave, Troy, NY 12180, USA",
   "https://ntu-beyond-binary-2027.devpost.com/": "50 Nanyang Ave, Singapore 639798",
   "https://nutech-hackfest-2026.devpost.com/": "Karnal Sher Khan Shaheed Rd, I-12, Pakistan",
@@ -312,6 +313,14 @@
   "32 leavygreave rd, broomhall, sheffield s3 7rd, uk": [
    53.38162,
    -1.48214
+  ],
+  "3225 erindale station rd, mississauga, on l5c 1y5, canada": [
+   43.56258,
+   -79.64687
+  ],
+  "328 w hastings st, vancouver, bc v6b 0p7, canada": [
+   49.28294,
+   -123.11078
   ],
   "330 yale ave n, seattle, wa 98109, usa": [
    47.62172,
@@ -662,6 +671,10 @@
    12.80269,
    77.50882
   ],
+  "khu đô thị mỗ lao, hà đông, hà nội, vietnam": [
+   20.97022,
+   105.77496
+  ],
   "kim wilcox drive n, riverside, ca 92507, usa": [
    33.97557,
    -117.32535
@@ -748,6 +761,10 @@
   "online": [
    43.59047,
    3.85951
+  ],
+  "oshawa, ontario, ca": [
+   43.89756,
+   -78.86353
   ],
   "ottawa, ontario , ca": [
    45.42088,
