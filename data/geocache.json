@@ -7,6 +7,7 @@
   "https://aichr-space.devpost.com/": "5555 Greenwich Rd, Virginia Beach, VA 23462, USA",
   "https://algoconnect-quantathon-2026.devpost.com/": "285 Pl. d'Youville, Montréal, QC H2Y 2A4, Canada",
   "https://algosoup-fde-hackathon.devpost.com/": "74 Great Eastern St, London EC2A 3JL, UK",
+  "https://amherst-flashpoint-hackathon.devpost.com/": "21 Merrill Science Dr, Amherst, MA 01002, USA",
   "https://atmhackathon.devpost.com/": "372 Bay St. #200, Toronto, ON M5H 2W9, Canada",
   "https://bc-hacks-26.devpost.com/": "3187 University Way, Kelowna, BC V1V 1V7, Canada",
   "https://bearhacks2027.devpost.com/": "4180 Duke of York Blvd, Mississauga, ON L5B 0G5, Canada",
@@ -255,6 +256,10 @@
   "2053 main mall, vancouver, bc v6t 1z2, canada": [
    49.26504,
    -123.25387
+  ],
+  "21 merrill science dr, amherst, ma 01002, usa": [
+   42.37017,
+   -72.51327
   ],
   "21 wellesley college rd, wellesley, ma 02481, usa": null,
   "2240 university ave e, waterloo, on n2k 0g3, canada": null,
