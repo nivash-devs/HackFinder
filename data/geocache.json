@@ -6,6 +6,8 @@
   "https://ai-usc.devpost.com/": "1031 Downey Way, Los Angeles, CA 90089, USA",
   "https://aichr-space.devpost.com/": "5555 Greenwich Rd, Virginia Beach, VA 23462, USA",
   "https://algoconnect-quantathon-2026.devpost.com/": "285 Pl. d'Youville, Montréal, QC H2Y 2A4, Canada",
+  "https://algosoup-fde-hackathon.devpost.com/": "74 Great Eastern St, London EC2A 3JL, UK",
+  "https://atmhackathon.devpost.com/": "372 Bay St. #200, Toronto, ON M5H 2W9, Canada",
   "https://bc-hacks-26.devpost.com/": "3187 University Way, Kelowna, BC V1V 1V7, Canada",
   "https://bearhacks2027.devpost.com/": "4180 Duke of York Blvd, Mississauga, ON L5B 0G5, Canada",
   "https://bharat-builds-tour.devpost.com/": "Jaipur, Rajasthan, India",
@@ -57,6 +59,7 @@
   "https://hack-the-galaxy-2027.devpost.com/": "AQ Building, 8888 University Dr W, Burnaby, BC V5A 1S6, Canada",
   "https://hack-the-harvest.devpost.com/": "4480 2nd Ave, Sacramento, CA 95817, USA",
   "https://hack-the-nest.devpost.com/": "Oakwood Center Lot, 900 Oakwood St, Ypsilanti, MI 48197, USA",
+  "https://hack-the-ridge-2026.devpost.com/": "1123 Glenashton Dr, Oakville, ON L6H 5M1, Canada",
   "https://hack-western-13.devpost.com/": "1400 Western Rd, London, ON N6G 2V4, Canada",
   "https://hack4good-clark.devpost.com/": "7 Hawthorne St, Worcester, MA 01610, USA",
   "https://hackai-toronto.devpost.com/": "100 Queens Quay W, Toronto, ON M5J 2G4, Canada",
@@ -180,6 +183,10 @@
   "11200 sw 8th st, miami, fl 33199, usa": [
    25.75539,
    -80.37628
+  ],
+  "1123 glenashton dr, oakville, on l6h 5m1, canada": [
+   43.48937,
+   -79.69884
   ],
   "113 w 60th st, new york, ny 10023, usa": [
    40.77077,
@@ -321,6 +328,10 @@
    38.90894,
    -77.07458
   ],
+  "372 bay st., toronto, on m5h 2w9, canada": [
+   43.65096,
+   -79.38152
+  ],
   "400 24th ave s, nashville, tn 37240, usa": [
    36.14499,
    -86.80422
@@ -423,6 +434,10 @@
    -97.11474
   ],
   "72, service rd, lrde layout, doddanekundi, marathahalli, bengaluru, karnataka 560037, india": null,
+  "74 great eastern st, london ec2a 3jl, uk": [
+   51.52568,
+   -0.08248
+  ],
   "75a chancellors cir, winnipeg, mb r3t 2n2, canada": [
    49.80904,
    -97.13292
