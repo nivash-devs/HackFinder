@@ -133,6 +133,7 @@
   "https://tuj-fall-2026-hackathon.devpost.com/": "1 Chome-14 Taishido, Setagaya City, Tokyo 154-0004, Japan",
   "https://tum-xr-hackathon-2026.devpost.com/": null,
   "https://ubc-hackathon-2026.devpost.com/": "AT&T Executive Education & Conference Center, 1900 University Ave, Austin, TX 78705, USA",
+  "https://ucl-legal-tech-hackathon.devpost.com/": "Gower St, London, UK",
   "https://uw-msds-2026.devpost.com/": "45th Street Plaza, 1100 NE 45th St, Seattle, WA 98105, USA",
   "https://vandyhacks-xiii.devpost.com/": "400 24th Ave S, Nashville, TN 37240, USA",
   "https://vibeathon-mexico-2026.devpost.com/": "Blvd. Pdte. Manuel Ávila Camacho 261, Periodista, Miguel Hidalgo, 11220 Ciudad de México, CDMX, Mexico",
@@ -625,6 +626,10 @@
   "george sherman union, 775 commonwealth ave, boston, ma 02215, usa": [
    42.35097,
    -71.10898
+  ],
+  "gower st, london, uk": [
+   51.52394,
+   -0.13421
   ],
   "h2, 4000 central florida blvd, orlando, fl 32816, usa": null,
   "hamilton, ontario, ca": [
