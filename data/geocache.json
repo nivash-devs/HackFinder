@@ -83,6 +83,7 @@
   "https://hudhackher.devpost.com/": "Canalside East, Huddersfield HD1 3DR, UK",
   "https://immerse-the-bay-2026.devpost.com/": "450 Jane Stanford Way, Stanford, CA 94305, USA",
   "https://innovate-in-windsor-hackathon.devpost.com/": "Chrysler Hall Tower, 401 Sunset Ave, Windsor, ON N9B 3P4, Canada",
+  "https://interloop-ai-hackathon.devpost.com/": "Vardhman Trade Centre, Lala Lajpat Rai Rd, Nehru Place, New Delhi, Delhi 110019, India",
   "https://javathon-ai-free-hackathon.devpost.com/": "Herbert G. Oxendine Science Building, 1403 Old Main Rd, Pembroke, NC 28372, USA",
   "https://k-dub-hacks.devpost.com/": "2240 University Ave, Waterloo, ON N2K 0G3, Canada",
   "https://kaya-ai-grand-challenge.devpost.com/": "Mumbai, Maharashtra, India",
@@ -118,6 +119,7 @@
   "https://sandbox-test-2.devpost.com/": "10504 Princess Elizabeth Ave NW, Edmonton, AB T5G 3K4, Canada",
   "https://sapiens-hackathon.devpost.com/": "501 Folsom St, San Francisco, CA 94105, USA",
   "https://sc-quantathon-v4.devpost.com/": "405 S Palmetto Blvd, Clemson, SC 29634, USA",
+  "https://softcom-27-hackathon.devpost.com/": "Tarbela Rd, Topi, 23640, Pakistan",
   "https://spartahack-12.devpost.com/": "642 Red Cedar Rd, East Lansing, MI 48824, USA",
   "https://start-hack-league-munich-2026.devpost.com/": "Audimax, Maxvorstadt, 80333 München, Germany",
   "https://stupideas-ottawa-f26.devpost.com/": "7 Bayview Station Rd, Ottawa, ON K1Y 2C5, Canada",
@@ -691,6 +693,7 @@
    32.84585,
    -117.25757
   ],
+  "lala lajpat rai rd, nehru place, new delhi, delhi 110019, india": null,
   "leeds, west yorkshire, gb": [
    53.79742,
    -1.54379
@@ -746,6 +749,10 @@
   "mumbai, maharashtra, india": [
    19.055,
    72.8692
+  ],
+  "nehru place, new delhi, delhi 110019, india": [
+   28.54819,
+   77.25333
   ],
   "newfoundland and labrador / avalon peninsula, ca": null,
   "oakville, ontario, ca": [
@@ -875,6 +882,10 @@
    -123.25006
   ],
   "student union building, 4505 s maryland pkwy, las vegas, nv 89154, usa": null,
+  "tarbela rd, topi, 23640, pakistan": [
+   34.03045,
+   72.66804
+  ],
   "tempe, arizona, us": [
    33.42551,
    -111.94002
@@ -913,6 +924,7 @@
    49.26087,
    -123.11395
   ],
+  "vardhman trade centre, lala lajpat rai rd, nehru place, new delhi, delhi 110019, india": null,
   "vestal, ny, us": [
    42.08507,
    -76.05381
