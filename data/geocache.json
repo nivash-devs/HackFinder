@@ -124,6 +124,7 @@
   "https://start-hack-league-munich-2026.devpost.com/": "Audimax, Maxvorstadt, 80333 München, Germany",
   "https://stupideas-ottawa-f26.devpost.com/": "7 Bayview Station Rd, Ottawa, ON K1Y 2C5, Canada",
   "https://sunhacks-2026.devpost.com/": "Undergraduate Academic Services Building, 400 E Orange St., Tempe, AZ 85281, USA",
+  "https://superset-reliable-enterprise.devpost.com/": "140 New Montgomery St, San Francisco, CA 94105, USA",
   "https://svchackathon2027.devpost.com/": "2405 E College Way, Mount Vernon, WA 98273, USA",
   "https://tbd-hackathon.devpost.com/": "3401 Grays Ferry Ave, Philadelphia, PA 19146, USA",
   "https://techtotreasure.devpost.com/": "880 Tully Rd, San Jose, CA 95111, USA",
@@ -215,6 +216,10 @@
    -121.91
   ],
   "14, 16 rue voltaire, 94270 le kremlin-bicêtre, france": null,
+  "140 new montgomery st, san francisco, ca 94105, usa": [
+   37.78669,
+   -122.39989
+  ],
   "140 w 19th ave bldg 151, columbus, oh 43210, usa": null,
   "140 w 62nd st, new york, ny 10023, usa": [
    40.77128,
@@ -743,6 +748,10 @@
    -73.56981
   ],
   "montreal, qc, ca": [
+   45.50318,
+   -73.56981
+  ],
+  "montreal, quebec, ca": [
    45.50318,
    -73.56981
   ],
