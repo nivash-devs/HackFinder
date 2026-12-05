@@ -137,6 +137,7 @@
   "https://tidalbyte-26.devpost.com/": "275 Joe Routt Blvd, College Station, TX 77840, USA",
   "https://tuj-fall-2026-hackathon.devpost.com/": "1 Chome-14 Taishido, Setagaya City, Tokyo 154-0004, Japan",
   "https://tum-xr-hackathon-2026.devpost.com/": null,
+  "https://u-tec-hackathon-gamma.devpost.com/": "Bharatpur, Bagmati Province 44200, Nepal",
   "https://ubc-hackathon-2026.devpost.com/": "AT&T Executive Education & Conference Center, 1900 University Ave, Austin, TX 78705, USA",
   "https://ucl-legal-tech-hackathon.devpost.com/": "Gower St, London, UK",
   "https://uw-msds-2026.devpost.com/": "45th Street Plaza, 1100 NE 45th St, Seattle, WA 98105, USA",
@@ -149,6 +150,7 @@
   "https://whrac.devpost.com/": "Parking lot, 330 Yale Ave N, Seattle, WA 98109, USA",
   "https://whs-build.devpost.com/": "14201 Briar Forest Dr, Houston, TX 77077, USA",
   "https://wics-geaux-hack-2027.devpost.com/": "3304 S Quad Dr, Baton Rouge, LA 70803, USA",
+  "https://wics-pava-idea-to-startup.devpost.com/": "Baltimore, MD 21218, USA",
   "https://wohack.devpost.com/": "Bancroft Building, Bethnal Green, London E1 4NP, UK",
   "https://youtube-automation-hackathon.devpost.com/": "Vancouver, BC, Canada"
  },
@@ -540,6 +542,10 @@
    40.37559,
    49.8328
   ],
+  "baltimore, md 21218, usa": [
+   39.29088,
+   -76.61076
+  ],
   "banani, dhaka, bangladesh": [
    23.79032,
    90.4077
@@ -552,6 +558,10 @@
   "bethnal green, london e1 4np, uk": [
    51.53035,
    -0.05616
+  ],
+  "bharatpur, bagmati province 44200, nepal": [
+   27.68119,
+   84.43017
   ],
   "blvd. pdte. manuel ávila camacho 261, periodista, miguel hidalgo, 11220 ciudad de méxico, cdmx, mexico": null,
   "boltzmannstraße 3, 85748 garching bei münchen, germany": [
