@@ -70,6 +70,7 @@
   "https://hackstorm3.devpost.com/": "San Francisco, CA, USA",
   "https://hacksussex-gamejam-2026.devpost.com/": "Falmer, Brighton, UK",
   "https://hacktcnj-2027.devpost.com/": "2000 Pennington Rd, Ewing Township, NJ 08618, USA",
+  "https://hackthewaveform.devpost.com/": "2511 San Gabriel St, Austin, TX 78705, USA",
   "https://hackumass-xiv.devpost.com/": "650 N Pleasant St, Amherst, MA 01002, USA",
   "https://hackuncp-2027.devpost.com/": "1 University Drive, Pembroke, NC 28372, USA",
   "https://hackuta-8.devpost.com/": "701 S Nedderman Dr, Arlington, TX 76019, USA",
@@ -301,6 +302,10 @@
    -73.89489
   ],
   "2500 chem. de polytechnique, montreal, qc h3t 1j4, canada": null,
+  "2511 san gabriel st, austin, tx 78705, usa": [
+   30.29039,
+   -97.74725
+  ],
   "275 joe routt blvd, college station, tx 77840, usa": [
    30.61223,
    -96.34122
