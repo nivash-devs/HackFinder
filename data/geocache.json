@@ -33,6 +33,7 @@
   "https://cutie-hack-2026.devpost.com/": "Kim Wilcox Drive N, Riverside, CA 92507, USA",
   "https://cyberderby.devpost.com/": "Banani, Dhaka, Bangladesh",
   "https://datathon-polyfinances-bnc-aws.devpost.com/": "Pavillons Pierre-Lassonde et Claudette McKay-Lassonde, 2500 Chem. de Polytechnique, Montreal, QC H3T 1J4, Canada",
+  "https://defy-27.devpost.com/": "VIT Chennai Basket Ball Court, VIT Chennai Campus, Kelambakkam - Vandalur Rd, Kovilancheri, Tamil Nadu 600127, India",
   "https://desert-dev-lab-2027.devpost.com/": "609 Broadway Blvd NE, Albuquerque, NM 87102, USA",
   "https://design-at-ut-designathon-2026.devpost.com/": "Main Building, 110 Inner Campus Drive, Austin, TX 78705, USA",
   "https://developerweek-2027-hackathon.devpost.com/": "5001 Great America Pkwy, Santa Clara, CA 95054, USA",
@@ -693,6 +694,7 @@
    12.80269,
    77.50882
   ],
+  "kelambakkam - vandalur rd, kovilancheri, tamil nadu 600127, india": null,
   "khu đô thị mỗ lao, hà đông, hà nội, vietnam": [
    20.97022,
    105.77496
@@ -704,6 +706,10 @@
   "kingston, ontario, ca": [
    44.30542,
    -76.42838
+  ],
+  "kovilancheri, tamil nadu 600127, india": [
+   12.88254,
+   80.17049
   ],
   "la jolla, ca 92093, usa": [
    32.84016,
@@ -953,6 +959,8 @@
    42.08507,
    -76.05381
   ],
+  "vit chennai basket ball court, vit chennai campus, kelambakkam - vandalur rd, kovilancheri, tamil nadu 600127, india": null,
+  "vit chennai campus, kelambakkam - vandalur rd, kovilancheri, tamil nadu 600127, india": null,
   "washburn building, 100 institute rd, worcester, ma 01609, usa": null,
   "waterloo, on n2k 0g3, canada": [
    43.46527,
