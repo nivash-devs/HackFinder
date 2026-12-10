@@ -49,6 +49,7 @@
   "https://ese1110f26.devpost.com/": "200 S 33rd St, Philadelphia, PA 19104, USA",
   "https://ese4500f26.devpost.com/": "3317 Chestnut St Bridge, Philadelphia, PA, USA",
   "https://eurekahacks-jr.devpost.com/": "1430 Trafalgar Rd, Oakville, ON L6H 2L1, Canada",
+  "https://femmehacks-2027.devpost.com/": "3330 Walnut St, Philadelphia, PA 19104, USA",
   "https://firebird-hacks-32077.devpost.com/": "8210 Lankford Hwy, Oak Hall, VA 23416, USA",
   "https://forgehacks-biztech.devpost.com/": "Pharmaceutical Sciences Building, 2405 Wesbrook Mall, Vancouver, BC V6T 1Z3, Canada",
   "https://free-aws-courses.devpost.com/": "Online",
@@ -57,6 +58,7 @@
   "https://gtransformer-buildathon-2026.devpost.com/": "Milpitas, CA, USA",
   "https://h-a-r-d-hack-2027.devpost.com/": "9736 Engineers Ln, La Jolla, CA 92093, USA",
   "https://hack-a-ton-with-friends.devpost.com/": "11762 106 St, Edmonton, AB T5G 3H6, Canada",
+  "https://hack-city-gdgc-batna.devpost.com/": "Batna, Algeria",
   "https://hack-peel.devpost.com/": "3225 Erindale Station Rd, Mississauga, ON L5C 1Y5, Canada",
   "https://hack-the-galaxy-2027.devpost.com/": "AQ Building, 8888 University Dr W, Burnaby, BC V5A 1S6, Canada",
   "https://hack-the-harvest.devpost.com/": "4480 2nd Ave, Sacramento, CA 95817, USA",
@@ -78,6 +80,7 @@
   "https://hackva27.devpost.com/": "Food Services Building, 8451 Lake Dr, Annandale, VA 22003, USA",
   "https://haven-las-vegas.devpost.com/": "920 Pilot Rd, Las Vegas, NV 89119, USA",
   "https://haven-seattle.devpost.com/": "Seattle, WA, USA",
+  "https://haxiom-winter-hackathon-32368.devpost.com/": "9931 Willows Rd NE, Redmond, WA 98052, USA",
   "https://henhacks2027.devpost.com/": "Smith Hall, 18 Amstel Ave, Newark, DE 19716, USA",
   "https://her-200-hackathon.devpost.com/": "250 Bedford Park Blvd W, Bronx, NY 10468, USA",
   "https://hook-em-hacks-2027.devpost.com/": "Main Building, 110 Inner Campus Drive, Austin, TX 78705, USA",
@@ -125,6 +128,7 @@
   "https://softcom-27-hackathon.devpost.com/": "Tarbela Rd, Topi, 23640, Pakistan",
   "https://spartahack-12.devpost.com/": "642 Red Cedar Rd, East Lansing, MI 48824, USA",
   "https://start-hack-league-munich-2026.devpost.com/": "Audimax, Maxvorstadt, 80333 München, Germany",
+  "https://stevens-quackhacks-27.devpost.com/": "1 Castle Point Terrace, Hoboken, NJ 07030, USA",
   "https://stupideas-ottawa-f26.devpost.com/": "7 Bayview Station Rd, Ottawa, ON K1Y 2C5, Canada",
   "https://sunhacks-2026.devpost.com/": "Undergraduate Academic Services Building, 400 E Orange St., Tempe, AZ 85281, USA",
   "https://superset-reliable-enterprise.devpost.com/": "140 New Montgomery St, San Francisco, CA 94105, USA",
@@ -132,6 +136,7 @@
   "https://tbd-hackathon.devpost.com/": "3401 Grays Ferry Ave, Philadelphia, PA 19146, USA",
   "https://techtotreasure.devpost.com/": "880 Tully Rd, San Jose, CA 95111, USA",
   "https://testsubmissionhackathon.devpost.com/": "Parking lot, 330 Yale Ave N, Seattle, WA 98109, USA",
+  "https://tether-caribe-hack-2026.devpost.com/": "Cl 72 #41C - 64, El Recreo, Barranquilla, Atlántico, Colombia",
   "https://tfc26.devpost.com/": "45 Arctic Ave, St. John's, NL A1C 5S7, Canada",
   "https://the-upside-hack-2-0.devpost.com/": "5 Ave Taha Hussein, Tunis 1008, Tunisia",
   "https://theagent-to-agent-hackathon.devpost.com/": "OJone Building, 72, Service Rd, LRDE Layout, Doddanekundi, Marathahalli, Bengaluru, Karnataka 560037, India",
@@ -158,6 +163,10 @@
  },
  "geo": {
   "042 00, boženy němcovej 7, 042 00 košice-sever, slovakia": null,
+  "1 castle point terrace, hoboken, nj 07030, usa": [
+   40.74599,
+   -74.02585
+  ],
   "1 chome-14 taishido, setagaya city, tokyo 154-0004, japan": null,
   "1 pennefather ave, harare, zimbabwe": [
    -17.83081,
@@ -351,6 +360,10 @@
    -91.17941
   ],
   "3317 chestnut st bridge, philadelphia, pa, usa": null,
+  "3330 walnut st, philadelphia, pa 19104, usa": [
+   39.95219,
+   -75.19109
+  ],
   "3401 grays ferry ave, philadelphia, pa 19146, usa": [
    39.94025,
    -75.19979
@@ -508,6 +521,10 @@
    -115.15838
   ],
   "9736 engineers ln, la jolla, ca 92093, usa": null,
+  "9931 willows rd ne, redmond, wa 98052, usa": [
+   47.68889,
+   -122.15067
+  ],
   "aegidiistraße 70, 48143 münster, germany": [
    51.95989,
    7.62327
@@ -560,6 +577,10 @@
   "bath rd, west drayton ub7 0eq, uk": [
    51.48154,
    -0.46172
+  ],
+  "batna, algeria": [
+   35.55446,
+   6.1768
   ],
   "bethnal green, london e1 4np, uk": [
    51.53035,
@@ -614,6 +635,10 @@
   ],
   "center for computing & data sciences boston university, 665 commonwealth ave, boston, ma 02215, usa": null,
   "chrysler hall tower, 401 sunset ave, windsor, on n9b 3p4, canada": null,
+  "cl 72 - 64, el recreo, barranquilla, atlántico, colombia": [
+   10.98305,
+   -74.79517
+  ],
   "clemson, sc, us": [
    34.68507,
    -82.83641
@@ -621,6 +646,10 @@
   "coimbatore, tamil nadu, india": [
    11.00181,
    76.96284
+  ],
+  "college station, tx, us": [
+   30.61839,
+   -96.3456
   ],
   "columbus, oh 43210, usa": [
    39.96226,
