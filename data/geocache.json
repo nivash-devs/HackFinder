@@ -3,6 +3,7 @@
   "https://adahacks-2027.devpost.com/": "11308 89 Ave NW, Edmonton, AB T6G 2J5, Canada",
   "https://agentic-ai-elevenlabs-night.devpost.com/": "1208 S 4th St, Champaign, IL 61820, USA",
   "https://ai-agentathon.devpost.com/": "Kondampatty, Tamil Nadu, India",
+  "https://ai-for-the-next-billion.devpost.com/": "Tarbela Rd, Topi, Pakistan",
   "https://ai-health-hack-2.devpost.com/": "Paris, France",
   "https://ai-usc.devpost.com/": "1031 Downey Way, Los Angeles, CA 90089, USA",
   "https://aichr-space.devpost.com/": "5555 Greenwich Rd, Virginia Beach, VA 23462, USA",
@@ -63,6 +64,7 @@
   "https://hack-peel.devpost.com/": "3225 Erindale Station Rd, Mississauga, ON L5C 1Y5, Canada",
   "https://hack-the-galaxy-2027.devpost.com/": "AQ Building, 8888 University Dr W, Burnaby, BC V5A 1S6, Canada",
   "https://hack-the-harvest.devpost.com/": "4480 2nd Ave, Sacramento, CA 95817, USA",
+  "https://hack-the-herd-2027.devpost.com/": "25 East Dr, Amherst, MA 01002, USA",
   "https://hack-the-nest.devpost.com/": "Oakwood Center Lot, 900 Oakwood St, Ypsilanti, MI 48197, USA",
   "https://hack-the-ridge-2026.devpost.com/": "1123 Glenashton Dr, Oakville, ON L6H 5M1, Canada",
   "https://hack-western-13.devpost.com/": "1400 Western Rd, London, ON N6G 2V4, Canada",
@@ -307,6 +309,10 @@
   "2484 plainfield ave, south plainfield, nj 07080, usa": [
    40.58376,
    -74.41571
+  ],
+  "25 east dr, amherst, ma 01002, usa": [
+   42.37106,
+   -72.51335
   ],
   "25 kent ave, brooklyn, ny 11249, usa": [
    40.72294,
@@ -964,6 +970,10 @@
   ],
   "student union building, 4505 s maryland pkwy, las vegas, nv 89154, usa": null,
   "tarbela rd, topi, 23640, pakistan": [
+   34.03045,
+   72.66804
+  ],
+  "tarbela rd, topi, pakistan": [
    34.03045,
    72.66804
   ],
