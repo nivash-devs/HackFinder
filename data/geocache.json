@@ -105,6 +105,7 @@
   "https://miami-ai-hackathon.devpost.com/": "300 NE 2nd Ave, Miami, FL 33132, USA",
   "https://money-talks-3.devpost.com/": "140 W 62nd St, New York, NY 10023, USA",
   "https://mosque-expo-hackathon-2026.devpost.com/": "Bath Rd, West Drayton UB7 0EQ, UK",
+  "https://moss-inference-hackathon-blb.devpost.com/": "72, Service Rd, LRDE Layout, Doddanekundi, Doddanekkundi, Bengaluru, Karnataka 560037, India",
   "https://northstar.devpost.com/": "328 W Hastings St, Vancouver, BC V6B 0P7, Canada",
   "https://nsh-rpi-2027.devpost.com/": "51 College Ave, Troy, NY 12180, USA",
   "https://ntu-beyond-binary-2027.devpost.com/": "50 Nanyang Ave, Singapore 639798",
@@ -482,6 +483,7 @@
    32.72952,
    -97.11474
   ],
+  "72, service rd, lrde layout, doddanekundi, doddanekkundi, bengaluru, karnataka 560037, india": null,
   "72, service rd, lrde layout, doddanekundi, marathahalli, bengaluru, karnataka 560037, india": null,
   "74 great eastern st, london ec2a 3jl, uk": [
    51.52568,
@@ -657,6 +659,10 @@
    -83.00071
   ],
   "dayananda sagara educational institution, badamanavarathekaval, karnataka 560082, india": null,
+  "doddanekundi, doddanekkundi, bengaluru, karnataka 560037, india": [
+   12.97158,
+   77.69426
+  ],
   "doddanekundi, marathahalli, bengaluru, karnataka 560037, india": [
    12.95539,
    77.69003
@@ -773,6 +779,7 @@
    34.05369,
    -118.24277
   ],
+  "lrde layout, doddanekundi, doddanekkundi, bengaluru, karnataka 560037, india": null,
   "lrde layout, doddanekundi, marathahalli, bengaluru, karnataka 560037, india": null,
   "lulu chow wang campus center, 21 wellesley college rd, wellesley, ma 02481, usa": null,
   "main building, 110 inner campus drive, austin, tx 78705, usa": [
@@ -930,6 +937,7 @@
    47.60383,
    -122.33006
   ],
+  "service rd, lrde layout, doddanekundi, doddanekkundi, bengaluru, karnataka 560037, india": null,
   "service rd, lrde layout, doddanekundi, marathahalli, bengaluru, karnataka 560037, india": null,
   "setagaya city, tokyo 154-0004, japan": [
    35.64653,
