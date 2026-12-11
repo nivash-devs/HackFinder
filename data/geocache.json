@@ -2,6 +2,7 @@
  "devpost_address": {
   "https://adahacks-2027.devpost.com/": "11308 89 Ave NW, Edmonton, AB T6G 2J5, Canada",
   "https://agentic-ai-elevenlabs-night.devpost.com/": "1208 S 4th St, Champaign, IL 61820, USA",
+  "https://ai-agentathon.devpost.com/": "Kondampatty, Tamil Nadu, India",
   "https://ai-health-hack-2.devpost.com/": "Paris, France",
   "https://ai-usc.devpost.com/": "1031 Downey Way, Los Angeles, CA 90089, USA",
   "https://aichr-space.devpost.com/": "5555 Greenwich Rd, Virginia Beach, VA 23462, USA",
@@ -740,6 +741,10 @@
   "kingston, ontario, ca": [
    44.30542,
    -76.42838
+  ],
+  "kondampatty, tamil nadu, india": [
+   11.32158,
+   78.11078
   ],
   "kovilancheri, tamil nadu 600127, india": [
    12.88254,
