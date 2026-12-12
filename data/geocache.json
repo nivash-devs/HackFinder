@@ -131,6 +131,7 @@
   "https://sc-quantathon-v4.devpost.com/": "405 S Palmetto Blvd, Clemson, SC 29634, USA",
   "https://softcom-27-hackathon.devpost.com/": "Tarbela Rd, Topi, 23640, Pakistan",
   "https://spartahack-12.devpost.com/": "642 Red Cedar Rd, East Lansing, MI 48824, USA",
+  "https://spyhack-mis.devpost.com/": "Booth St E, Manchester, UK",
   "https://start-hack-league-munich-2026.devpost.com/": "Audimax, Maxvorstadt, 80333 München, Germany",
   "https://stevens-quackhacks-27.devpost.com/": "1 Castle Point Terrace, Hoboken, NJ 07030, USA",
   "https://stupideas-ottawa-f26.devpost.com/": "7 Bayview Station Rd, Ottawa, ON K1Y 2C5, Canada",
@@ -603,6 +604,10 @@
   "boltzmannstraße 3, 85748 garching bei münchen, germany": [
    48.26255,
    11.66804
+  ],
+  "booth st e, manchester, uk": [
+   53.46932,
+   -2.23262
   ],
   "boston, ma, us": [
    42.35883,
