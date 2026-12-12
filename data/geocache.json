@@ -44,6 +44,7 @@
   "https://devhacks-2027.devpost.com/": "75A Chancellors Cir, Winnipeg, MB R3T 2N2, Canada",
   "https://devhacks2026.devpost.com/": "Fontana Laboratories, 140 W 19th Ave bldg 151, Columbus, OH 43210, USA",
   "https://devnetwork-api-hackathon-2027.devpost.com/": "5001 Great America Pkwy, Santa Clara, CA 95054, USA",
+  "https://dhpmcc.devpost.com/": "200 Hackensack Ave, Hackensack, NJ 07601, USA",
   "https://dragonhacks-2027.devpost.com/": "3140 Market St, Philadelphia, PA 19103, USA",
   "https://dtit-hackathon-2026.devpost.com/": "042 00, Boženy Němcovej 7, 042 00 Košice-Sever, Slovakia",
   "https://eaglehacks2027.devpost.com/": "11098 Fgcu Blvd N, Fort Myers, FL 33965, USA",
@@ -272,6 +273,10 @@
   "1900 university ave, austin, tx 78705, usa": [
    30.28203,
    -97.74064
+  ],
+  "200 hackensack ave, hackensack, nj 07601, usa": [
+   40.90124,
+   -74.03534
   ],
   "200 s 33rd st, philadelphia, pa 19104, usa": [
    39.9524,
