@@ -2,6 +2,7 @@
  "devpost_address": {
   "https://adahacks-2027.devpost.com/": "11308 89 Ave NW, Edmonton, AB T6G 2J5, Canada",
   "https://agentic-ai-elevenlabs-night.devpost.com/": "1208 S 4th St, Champaign, IL 61820, USA",
+  "https://agora-edtech-sprint-hcm.devpost.com/": "Ho Chi Minh, Vietnam",
   "https://ai-agentathon.devpost.com/": "Kondampatty, Tamil Nadu, India",
   "https://ai-for-the-next-billion.devpost.com/": "Tarbela Rd, Topi, Pakistan",
   "https://ai-health-hack-2.devpost.com/": "Paris, France",
@@ -730,6 +731,10 @@
    24.94354
   ],
   "herbert g. oxendine science building, 1403 old main rd, pembroke, nc 28372, usa": null,
+  "ho chi minh, vietnam": [
+   10.77373,
+   106.7166
+  ],
   "i-12, pakistan": [
    33.62827,
    73.00294
