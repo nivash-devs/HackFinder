@@ -31,6 +31,7 @@
   "https://civic-hacks-2027-32027.devpost.com/": "Center for Computing & Data Sciences Boston University, 665 Commonwealth Ave, Boston, MA 02215, USA",
   "https://columbia-devfest-2027.devpost.com/": "Broadway & W 116th St, New York, NY 10027, USA",
   "https://creator-economy-you-hack.devpost.com/": "25 Kent Ave, Brooklyn, NY 11249, USA",
+  "https://cruzhacks27.devpost.com/": "Engineering 2, 1156 High St, Santa Cruz, CA 95064, USA",
   "https://cues-edge-impulse-hackathon.devpost.com/": "Cambridge, UK",
   "https://cursorflowaitr.devpost.com/": "Malwa County, Mangliya, Rahu Khedi, Indore, Madhya Pradesh 453771, India",
   "https://cutie-hack-2026.devpost.com/": "Kim Wilcox Drive N, Riverside, CA 92507, USA",
@@ -220,6 +221,10 @@
    -73.98512
   ],
   "11308 89 ave nw, edmonton, ab t6g 2j5, canada": null,
+  "1156 high st, santa cruz, ca 95064, usa": [
+   36.97738,
+   -122.05494
+  ],
   "11762 106 st, edmonton, ab t5g 3h6, canada": [
    53.57007,
    -113.50174
@@ -696,6 +701,7 @@
    53.54621,
    -113.49124
   ],
+  "engineering 2, 1156 high st, santa cruz, ca 95064, usa": null,
   "espoo, uusimaa, fi": [
    60.20497,
    24.65598
