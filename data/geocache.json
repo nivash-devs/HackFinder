@@ -22,6 +22,7 @@
   "https://bostonhacks-2026.devpost.com/": "George Sherman Union, 775 Commonwealth Ave, Boston, MA 02215, USA",
   "https://build-ai-on-kaspa.devpost.com/": "Bâtiment Voltaire, 14, 16 Rue Voltaire, 94270 Le Kremlin-Bicêtre, France",
   "https://build-day.devpost.com/": "Durham, UK",
+  "https://build-for-illinois-2027.devpost.com/": "614 E Daniel St, Champaign, IL 61820, USA",
   "https://build305.devpost.com/": "11200 SW 8th St, Miami, FL 33199, USA",
   "https://buildsgiving.devpost.com/": "10800 Torre Ave, Cupertino, CA 95014, USA",
   "https://business-battkefuekd.devpost.com/": "4802 Lakeview Ave, Yorba Linda, CA 92886, USA",
@@ -135,6 +136,7 @@
   "https://softcom-27-hackathon.devpost.com/": "Tarbela Rd, Topi, 23640, Pakistan",
   "https://spartahack-12.devpost.com/": "642 Red Cedar Rd, East Lansing, MI 48824, USA",
   "https://spyhack-mis.devpost.com/": "Booth St E, Manchester, UK",
+  "https://ss-hacker-team-2-0.devpost.com/": "Burari, Delhi, 110084, India",
   "https://start-hack-league-munich-2026.devpost.com/": "Audimax, Maxvorstadt, 80333 München, Germany",
   "https://stevens-quackhacks-27.devpost.com/": "1 Castle Point Terrace, Hoboken, NJ 07030, USA",
   "https://stupideas-ottawa-f26.devpost.com/": "7 Bayview Station Rd, Ottawa, ON K1Y 2C5, Canada",
@@ -477,6 +479,10 @@
    35.089,
    -106.64419
   ],
+  "614 e daniel st, champaign, il 61820, usa": [
+   40.10805,
+   -88.23002
+  ],
   "642 red cedar rd, east lansing, mi 48824, usa": [
    42.72627,
    -84.4824
@@ -635,6 +641,10 @@
   "brooklyn, new york, us": [
    40.6526,
    -73.94972
+  ],
+  "burari, delhi, 110084, india": [
+   28.7298,
+   77.19984
   ],
   "burnaby, bc v5a 1s6, canada": [
    49.24338,
